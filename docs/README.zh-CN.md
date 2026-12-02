@@ -7,7 +7,7 @@
 
 ## 当前版本与安装来源
 
-本源码版本为 **0.1.2**，版本 ZIP 见 [GitHub Releases](https://github.com/AceDataCloud/AceChatComfyUI/releases)。下文 Registry 安装段保留 **2026-10-19 已核 Active 的 0.1.0**；该旧 ZIP 尚不包含本版更新的图文、示例或修复。需要本版时，使用对应 GitHub Release ZIP，或等 Registry 中准确的 **0.1.2** 变为 Active 后再手选该版本；不要用默认 nightly 代替已核 stable。
+本源码目标为 **0.1.3**，作者 ZIP 请查 [GitHub Releases](https://github.com/AceDataCloud/AceChatComfyUI/releases)。截至 2026-12-03，Registry **0.1.2** 为 Active，但不包含本版首 Key 指引。下文 0.1.0 的安装证据为历史记录；请核对 [Registry 实时页面](https://registry.comfy.org/nodes/ace-chat)，作者发行与 Registry 版本分别核验。
 
 从 GitHub ZIP 安装：停止 ComfyUI，先备份已有同名节点目录，把 ZIP 内文件解压到 `ComfyUI/custom_nodes/ace-chat/`（不要多嵌套一层目录），在该目录运行 `python -m pip install -r requirements.txt`，然后重启并刷新。API Token 仍只配在实际启动进程环境中。GitHub ZIP 安装与 Registry/Manager 正式稳定版安装是不同路径。
 
