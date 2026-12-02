@@ -14,7 +14,7 @@ The chat node returns assistant text, tool calls JSON, usage JSON, response ID, 
 
 ## Current version and install source
 
-This source version is **0.1.2**. Check [GitHub Releases](https://github.com/AceDataCloud/AceChatComfyUI/releases) for its versioned ZIP. The Registry section below retains the last verified **Active 0.1.0 on 2026-10-19**; that older ZIP does not contain this release's updated guide, examples or fixes. To use this version, install its GitHub Release ZIP, or select the exact **0.1.2** Registry release once it becomes Active. Do not substitute the initial nightly selection for a verified stable release.
+This source targets **0.1.3**; check [GitHub Releases](https://github.com/AceDataCloud/AceChatComfyUI/releases) for its author ZIP. As of 2026-12-03, Registry **0.1.2** is Active; it does not contain this version's first-key guide. The 0.1.0 installation evidence below is historical. Author and Registry releases are separate.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/ace-chat/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
