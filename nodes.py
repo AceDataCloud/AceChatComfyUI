@@ -30,7 +30,7 @@ class AceChatCompletion:
     @classmethod
     def INPUT_TYPES(cls):
         return {"required": {
-            "model_id": ("STRING", {"default": "gpt-4.1-mini"}),
+            "model_id": ("STRING", {"default": "gpt-6-luna"}),
             "prompt": ("STRING", {"multiline": True, "default": "Explain this workflow in one sentence."}),
             "system_prompt": ("STRING", {"multiline": True, "default": ""}),
             "messages_json": ("STRING", {"multiline": True, "default": ""}),
