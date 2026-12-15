@@ -63,7 +63,7 @@ python main.py --cpu
 
 导入 [01-list-models.json](../examples/01-list-models.json) 只读列出当前 Key 可见的 model ID。列表可能包含只支持其他 API 的模型；聊天节点应选择当前可用于 Chat Completions 的精确 ID，并核对权限与价格。
 
-导入 [02-chat-completion.json](../examples/02-chat-completion.json) 前先确认价格，再只运行一次。`prompt` 和可选 `system_prompt` 适合简单对话；`messages_json` 填非空消息数组时优先使用；`tools_json` 可传 OpenAI 风格函数定义。`temperature=-1` 表示使用模型默认值。收费请求超时后先查 [Ace 控制台](https://platform.acedata.cloud/console/applications?utm_source=comfyui&utm_medium=referral&utm_campaign=evergreen&utm_content=acechatcomfyui_readme_zh_cn_api_key)记录，不自动重试。详见[隐私说明](PRIVACY.md)。
+导入 [02-chat-completion.json](../examples/02-chat-completion.json) 前先确认价格，再只运行一次。`prompt` 和可选 `system_prompt` 适合简单对话；`messages_json` 填非空消息数组时优先使用；`tools_json` 可传 OpenAI 风格函数定义。`temperature=-1` 时，请求会省略该参数并使用模型默认值。使用 `gpt-6-luna` 时请保留此设置。收费请求超时后先查 [Ace 控制台](https://platform.acedata.cloud/console/applications?utm_source=comfyui&utm_medium=referral&utm_campaign=evergreen&utm_content=acechatcomfyui_readme_zh_cn_api_key)记录，不自动重试。详见[隐私说明](PRIVACY.md)。
 
 模型列表接口只读，但本版可能缓存相同图输入；确需刷新时修改`filter_text`。不要为了刷新列表改聊天输入，那可能新建收费请求；收费聊天图先关闭自动队列。
 

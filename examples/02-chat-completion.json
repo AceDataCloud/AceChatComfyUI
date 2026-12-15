@@ -55,7 +55,7 @@
         "Node name for S&R": "AceChatCompletion"
       },
       "widgets_values": [
-        "gpt-4.1-mini",
+        "gpt-6-luna",
         "Explain this workflow in one sentence.",
         "",
         "",
